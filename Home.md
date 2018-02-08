@@ -6,7 +6,7 @@ Requirements
 - Cordova
 - Ionic
 - Android Studio
-+ Need to create a new emulator/have an android emulator up and running
+- Need to create a new emulator/have an android emulator up and running
 
 
 Commands:
