@@ -9,11 +9,22 @@ Requirements
 - Need to create a new emulator/have an android emulator up and running
 
 ## Step-by-step
-
+- first install npm on your computer if you haven't already by running this command in your terminal
+```
+npm install npm@latest -g
+```
+- then run this command to install what you need to make the app
+```
+npm install -g cordova ionic
+```
 - create a folder and in terminal clone the repository into it.
 ```
 git clone https://github.com/team-beakr/beakr_mobile-app.git
 ```
+
+
+
+
 
 
 
