@@ -8,11 +8,14 @@ Requirements
 - Android Studio
 - Need to create a new emulator/have an android emulator up and running
 
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+## Step-by-step
+
+- create a folder and in terminal clone the repository into it.
 ```
+git clone https://github.com/team-beakr/beakr_mobile-app.git
+```
+
+
 
 Commands:
 
