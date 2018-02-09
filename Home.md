@@ -8,6 +8,11 @@ Requirements
 - Android Studio
 - Need to create a new emulator/have an android emulator up and running
 
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 
 Commands:
 
