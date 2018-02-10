@@ -10,7 +10,7 @@ Requirements
 
 ## Step-by-step
 - first install npm on your computer if you haven't already by running this command in your terminal
-```bash
+```sh
 npm install npm@latest -g
 ```
 - then run this command to install what you need to make the app
