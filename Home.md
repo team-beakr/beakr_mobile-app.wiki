@@ -29,6 +29,7 @@ ionic start beakr_mobile-app blank
 - Next cd into your new app
 ```
 cd beakr_mobile-app blank
+```
 - Next you need to add android as a platform for your application
 ```
 ionic cordova platform add android
@@ -37,17 +38,12 @@ ionic cordova platform add android
 
 
 
-
-
-
-Commands:
-
-cd beakr_mobile-app (make sure you are in the ionic app folder within the base folder)
-
-Then run these commands: 
-
-cordova platform add android (Do this to compile everything)
-
+Then run these commands:
+ 
+```
 cordova run (Running this command with an emulator open the app on the emulator)
-
-Can also run (ionic serve) to running on a localhost port in browser
+```
+or
+```
+ionic serve to running on a localhost port in browser
+```
