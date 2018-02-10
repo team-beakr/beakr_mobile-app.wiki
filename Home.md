@@ -38,12 +38,14 @@ ionic cordova platform add android
 
 
 
-Then run these commands:
+Then run these commands to display your application on an emulator:
  
 ```
-cordova run (Running this command with an emulator open the app on the emulator)
+cordova run 
 ```
 or
 ```
-ionic serve to running on a localhost port in browser
+ionic serve
 ```
+
+### Note: these commands must be run with an android studio emulator up and running.
