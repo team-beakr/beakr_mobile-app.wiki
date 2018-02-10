@@ -39,7 +39,6 @@ cd beakr_mobile-app blank
 
 ```
 ionic cordova platform add android
-
 ```
 - you should now have successfully created an ionic cordova android application!
 
