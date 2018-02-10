@@ -21,7 +21,19 @@ npm install -g cordova ionic
 ```
 git clone https://github.com/team-beakr/beakr_mobile-app.git
 ```
-
+- cd into that repo and then create the mobile app.
+```
+ionic start beakr_mobile-app blank 
+```
+- when prompted "Install the free Ionic Pro SDK and connect your app?" select No
+- Next cd into your new app
+```
+cd beakr_mobile-app blank
+- Next you need to add android as a platform for your application
+```
+ionic cordova platform add android
+```
+- you should now have successfully created an ionic cordova android application!
 
 
 
