@@ -33,7 +33,7 @@ ionic start beakr_mobile-app blank
 - Next cd into your new app
 
 ```
-cd beakr_mobile-app blank
+cd beakr_mobile-app android_beakr
 ```
 - Next you need to add android as a platform for your application
 
@@ -54,6 +54,15 @@ or
 ```
 ionic serve
 ```
+
+# Getting Changes/Making Changes
+When making changes to submodules like andriod_beakr (where the ionic implementation lies) you need to push changes to that repo and then pull those changes in this outer one and push them as well.
+
+While inside `andriod_beakr/`:
+Make your changes like you would any other normal repo and push them.
+
+Then `cd ..` into the outer repo and do a `git status` to see if the new changes appear as uncommitted. If they appear then push them like any other changes and that will update where the outer repo is pointing to the submodules' history.
+
 
 
 
